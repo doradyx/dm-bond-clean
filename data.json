@@ -1,10 +1,6 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "ten_year_yield_curve": [
-    {
-      "date": "2026-09-02",
-      "yield": 1.6861
-    },
     {
       "date": "2026-09-03",
       "yield": 1.6798
@@ -242,36 +238,12 @@
       "yield": 1.584
     }
   ],
-  "treasury_issues": [
-    {
-      "date": "2026-11-24",
-      "code": "260024.IB",
-      "tenor": "5Y",
-      "amount": 1206.8,
-      "yield": 1.29,
-      "yield_label": "发行收益率",
-      "multiple": 2.81
-    },
-    {
-      "date": "2026-11-24",
-      "code": "260023.IB",
-      "tenor": "10Y",
-      "amount": 809.9,
-      "yield": 1.56,
-      "yield_label": "发行收益率",
-      "multiple": 4.91
-    },
-    {
-      "date": "2026-11-24",
-      "code": "269976.IB",
-      "tenor": "91D",
-      "amount": 600.0,
-      "yield": 1.1466,
-      "yield_label": "综合收益率",
-      "multiple": 2.49
-    }
-  ],
+  "treasury_issues": [],
   "government_payments": [
+    {
+      "date": "2026-12-01",
+      "net": 623.49
+    },
     {
       "date": "2026-11-30",
       "net": 855.22
@@ -295,10 +267,6 @@
     {
       "date": "2026-11-25",
       "net": 3109.25
-    },
-    {
-      "date": "2026-11-24",
-      "net": 702.46
     }
   ]
 }
