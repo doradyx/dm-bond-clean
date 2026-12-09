@@ -236,6 +236,10 @@
     {
       "date": "2026-12-08",
       "yield": 1.5461
+    },
+    {
+      "date": "2026-12-09",
+      "yield": 1.5368
     }
   ],
   "treasury_issues": [
@@ -246,16 +250,16 @@
       "amount": 0.0,
       "yield": 1.49,
       "yield_label": "发行收益率",
-      "multiple": null
+      "multiple": 3.7
     },
     {
       "date": "2026-12-09",
       "code": "269979.IB",
       "tenor": "91D",
-      "amount": 600.0,
-      "yield": null,
-      "yield_label": "边际收益率",
-      "multiple": null
+      "amount": 600.1,
+      "yield": 1.098,
+      "yield_label": "综合收益率",
+      "multiple": 3.05
     },
     {
       "date": "2026-12-04",
