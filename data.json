@@ -236,6 +236,10 @@
     {
       "date": "2026-12-11",
       "yield": 1.5173
+    },
+    {
+      "date": "2026-12-14",
+      "yield": 1.5077
     }
   ],
   "treasury_issues": [
@@ -243,19 +247,19 @@
       "date": "2026-12-14",
       "code": "260024.IB",
       "tenor": "5Y",
-      "amount": 0.0,
+      "amount": 1100.0,
       "yield": 1.29,
       "yield_label": "发行收益率",
-      "multiple": null
+      "multiple": 3.65
     },
     {
       "date": "2026-12-14",
       "code": "260025.IB",
       "tenor": "2Y",
       "amount": 1100.0,
-      "yield": null,
-      "yield_label": "边际收益率",
-      "multiple": null
+      "yield": 1.05,
+      "yield_label": "发行收益率",
+      "multiple": 3.06
     },
     {
       "date": "2026-12-09",
