@@ -236,6 +236,10 @@
     {
       "date": "2026-12-15",
       "yield": 1.501
+    },
+    {
+      "date": "2026-12-16",
+      "yield": 1.5018
     }
   ],
   "treasury_issues": [
@@ -252,7 +256,7 @@
       "date": "2026-12-16",
       "code": "269981.IB",
       "tenor": "63D",
-      "amount": 300.0,
+      "amount": 302.0,
       "yield": 0.9401,
       "yield_label": "综合收益率",
       "multiple": 3.91
@@ -261,7 +265,7 @@
       "date": "2026-12-16",
       "code": "269982.IB",
       "tenor": "91D",
-      "amount": 600.0,
+      "amount": 600.1,
       "yield": 0.9811,
       "yield_label": "综合收益率",
       "multiple": 2.77
