@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "ten_year_yield_curve": [
     {
       "date": "2026-10-08",
@@ -253,6 +253,10 @@
   "treasury_issues": [],
   "government_payments": [
     {
+      "date": "2027-01-01",
+      "net": null
+    },
+    {
       "date": "2026-12-31",
       "net": -17.0
     },
@@ -275,10 +279,6 @@
     {
       "date": "2026-12-26",
       "net": null
-    },
-    {
-      "date": "2026-12-25",
-      "net": 20.0
     }
   ]
 }
